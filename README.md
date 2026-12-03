@@ -1,5 +1,7 @@
-# PyThea cloud launcher
+# The link deployed
+https://pythea-cme-analysis.streamlit.app/
 
+# PyThea cloud launcher
 Deploy the official PyThea application for CME GCS fitting. This repository is a thin launcher, not a reimplementation. Upstream: https://github.com/AthKouloumvakos/PyThea (GPL-3.0).
 
 ## Streamlit Community Cloud
@@ -8,7 +10,7 @@ Deploy the official PyThea application for CME GCS fitting. This repository is a
 3. Deploy. Check build logs if installation fails.
 
 ## Local backup (Python 3.12)
-```sh
+```python
 python -m pip install -r requirements.txt
 python -m streamlit run streamlit_app.py
 ```
